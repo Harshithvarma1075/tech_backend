@@ -1,0 +1,164 @@
+{
+  "technologies": [
+    {
+      "id": 1,
+      "name": "Artificial Intelligence",
+      "category": "Computer Science",
+      "level": "Advanced",
+      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995",
+      "description": "Artificial Intelligence enables machines to simulate human intelligence and decision making.",
+      "inventedBy": "John McCarthy",
+      "introduced": "1956",
+      "demand": "Very High",
+      "salaryRange": "8-25 LPA",
+      "applications": "Chatbots, Healthcare, Automation",
+      "companies": [
+        "OpenAI",
+        "Google",
+        "Microsoft",
+        "Meta"
+      ],
+      "rating": 4.9
+    },
+    {
+      "id": 2,
+      "name": "Machine Learning",
+      "category": "Artificial Intelligence",
+      "level": "Intermediate",
+      "image": "https://images.unsplash.com/photo-1526379095098-d400fd0bf935",
+      "description": "Machine Learning allows systems to learn patterns from data without explicit programming.",
+      "inventedBy": "Arthur Samuel",
+      "introduced": "1959",
+      "demand": "High",
+      "salaryRange": "7-20 LPA",
+      "applications": "Prediction, Recommendation Systems",
+      "companies": [
+        "Amazon",
+        "Netflix",
+        "Tesla",
+        "Spotify"
+      ],
+      "rating": 4.8
+    },
+    {
+      "id": 3,
+      "name": "Blockchain",
+      "category": "Distributed Systems",
+      "level": "Advanced",
+      "image": "https://images.unsplash.com/photo-1639762681057-408e52192e55",
+      "description": "Blockchain is a decentralized ledger technology that securely records transactions.",
+      "inventedBy": "Satoshi Nakamoto",
+      "introduced": "2008",
+      "demand": "Growing",
+      "salaryRange": "10-30 LPA",
+      "applications": "Cryptocurrency, Smart Contracts",
+      "companies": [
+        "Ethereum",
+        "Polygon",
+        "Binance",
+        "Coinbase"
+      ],
+      "rating": 4.7
+    },
+    {
+      "id": 4,
+      "name": "Cyber Security",
+      "category": "Security",
+      "level": "Intermediate",
+      "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b",
+      "description": "Cyber Security protects systems, networks and data from digital attacks.",
+      "inventedBy": "Evolved Field",
+      "introduced": "1970s",
+      "demand": "Very High",
+      "salaryRange": "6-22 LPA",
+      "applications": "Network Security, Ethical Hacking",
+      "companies": [
+        "Cisco",
+        "Palo Alto",
+        "CrowdStrike",
+        "IBM"
+      ],
+      "rating": 4.8
+    },
+    {
+      "id": 5,
+      "name": "Cloud Computing",
+      "category": "Infrastructure",
+      "level": "Intermediate",
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa",
+      "description": "Cloud Computing provides on-demand access to computing resources over the internet.",
+      "inventedBy": "Modern Cloud Providers",
+      "introduced": "2006",
+      "demand": "Very High",
+      "salaryRange": "7-24 LPA",
+      "applications": "Web Hosting, Storage, DevOps",
+      "companies": [
+        "AWS",
+        "Microsoft Azure",
+        "Google Cloud",
+        "Oracle"
+      ],
+      "rating": 4.8
+    },
+    {
+      "id": 6,
+      "name": "Data Science",
+      "category": "Analytics",
+      "level": "Intermediate",
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3",
+      "description": "Data Science combines statistics, programming, and business knowledge to extract insights from data.",
+      "inventedBy": "Multiple Contributors",
+      "introduced": "2000s",
+      "demand": "Very High",
+      "salaryRange": "8-25 LPA",
+      "applications": "Business Analytics, Forecasting, Data Visualization",
+      "companies": [
+        "Netflix",
+        "Uber",
+        "Amazon",
+        "Flipkart"
+      ],
+      "rating": 4.9
+    },
+    {
+      "id": 7,
+      "name": "Internet of Things",
+      "category": "Embedded Systems",
+      "level": "Intermediate",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475",
+      "description": "IoT connects physical devices to the internet for monitoring and automation.",
+      "inventedBy": "Kevin Ashton",
+      "introduced": "1999",
+      "demand": "Growing",
+      "salaryRange": "6-18 LPA",
+      "applications": "Smart Homes, Smart Cities, Industrial Automation",
+      "companies": [
+        "Bosch",
+        "Intel",
+        "Samsung",
+        "Siemens"
+      ],
+      "rating": 4.6
+    },
+    {
+      "id": 8,
+      "name": "DevOps",
+      "category": "Software Engineering",
+      "level": "Intermediate",
+      "image": "https://images.unsplash.com/photo-1555949963-aa79dcee981c",
+      "description": "DevOps combines development and operations to improve software delivery speed and reliability.",
+      "inventedBy": "Patrick Debois",
+      "introduced": "2009",
+      "demand": "High",
+      "salaryRange": "8-28 LPA",
+      "applications": "CI/CD, Automation, Cloud Deployment",
+      "companies": [
+        "Google",
+        "Amazon",
+        "Microsoft",
+        "Atlassian"
+      ],
+      "rating": 4.8
+    }
+  ]
+}
